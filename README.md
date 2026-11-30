@@ -33,7 +33,7 @@ I build web GIS dashboards and business software: ERP, inventory and accounting 
 
 [Shinwari Press](https://github.com/AbdulRahmanRahimi/shinwari-press-management-system) ·
 [AURUM Money Services](https://github.com/AbdulRahmanRahimi/aurum-money-services-ledger) ·
-[Poultry Store System](https://github.com/AbdulRahmanRahimi/poultry-store-management-system) ·
+[Royani Poultry Store System](https://github.com/AbdulRahmanRahimi/royani-poultry-store-system) ·
 [Mahmood Shah Auto Recycler](https://github.com/AbdulRahmanRahimi/mahmood-shah-auto-recycler) ·
 [Community Fund App](https://github.com/AbdulRahmanRahimi/community-fund-app) ·
 [Dar alBaraka](https://github.com/AbdulRahmanRahimi/dar-albaraka-travel-website) ·
