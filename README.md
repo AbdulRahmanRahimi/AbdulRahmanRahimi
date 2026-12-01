@@ -1,9 +1,16 @@
 <h1 align="center">Abdul Rahman Rahimi</h1>
 <h3 align="center">Software Developer &amp; Geospatial Analyst</h3>
-<p align="center">Founder of <b>Rahimi Tech Solution</b> · Vancouver, Canada</p>
+<p align="center">Founder of <a href="https://www.rahimitechsolution.com"><b>Rahimi Tech Solution</b></a> · Vancouver, Canada</p>
 
 <p align="center">
 I build web GIS dashboards and business software: ERP, inventory and accounting systems that companies in Afghanistan and Canada use every day.
+</p>
+
+<p align="center">
+<b>10+</b> business systems built for clients in Afghanistan and Canada ·
+<b>116</b> health facilities mapped across <b>29</b> districts ·
+accounting in <b>AFN, USD and INR</b> ·
+apps in <b>English, Dari and Pashto</b>
 </p>
 
 <p align="center">
@@ -55,3 +62,7 @@ I build web GIS dashboards and business software: ERP, inventory and accounting 
 [Blockchain Cryptocurrency](https://github.com/AbdulRahmanRahimi/python-blockchain-cryptocurrency) ·
 [Face-Recognition Attendance](https://github.com/AbdulRahmanRahimi/face-recognition-attendance-system) ·
 [OCR Document Automation](https://github.com/AbdulRahmanRahimi/ocr-document-automation)
+
+## Contact
+
+🌐 Website: [rahimitechsolution.com](https://www.rahimitechsolution.com)
