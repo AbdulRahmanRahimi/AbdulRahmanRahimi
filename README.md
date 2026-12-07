@@ -39,6 +39,7 @@ apps in <b>English, Dari and Pashto</b>
 ## More client work
 
 [Shinwari Press](https://github.com/AbdulRahmanRahimi/shinwari-press-management-system) ·
+[Pharmacy System](https://github.com/AbdulRahmanRahimi/pharmacy-system) ·
 [AURUM Money Services](https://github.com/AbdulRahmanRahimi/aurum-money-services-ledger) ·
 [Royani Poultry Store System](https://github.com/AbdulRahmanRahimi/royani-poultry-store-system) ·
 [Mahmood Shah Auto Recycler](https://github.com/AbdulRahmanRahimi/mahmood-shah-auto-recycler) ·
