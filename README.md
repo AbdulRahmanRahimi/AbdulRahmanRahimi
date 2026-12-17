@@ -40,6 +40,7 @@ apps in <b>English, Dari and Pashto</b>
 
 [Shinwari Press](https://github.com/AbdulRahmanRahimi/shinwari-press-management-system) ·
 [Ahoo Group](https://github.com/AbdulRahmanRahimi/ahoo-group-sales-management-system) ·
+[Akhwat Store](https://github.com/AbdulRahmanRahimi/akhwat-store-point-of-sale) ·
 [Pharmacy System](https://github.com/AbdulRahmanRahimi/pharmacy-system) ·
 [AURUM Money Services](https://github.com/AbdulRahmanRahimi/aurum-money-services-ledger) ·
 [Royani Poultry Store System](https://github.com/AbdulRahmanRahimi/royani-poultry-store-system) ·
